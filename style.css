@@ -7,8 +7,8 @@ header{text-align:center}
 header p{color:var(--redup)}
 .stiker-baris{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-bottom:12px}
 .stiker{padding:6px 12px;border-radius:99px;font-size:12px;font-weight:700;color:#fff;transform:rotate(-2deg)}
-.stiker.hijau{background:#10b981}
 .stiker.hijau{background:#10b981;color:#fff}
+.stiker.kuning{background:#f59e0b;transform:rotate(2deg)}
 .stiker.merah{background:#ef4444;color:#fff}
 #tombolTema{display:block;margin:12px auto;background:var(--kartu);color:var(--teks);border:1px solid var(--garis)}
 nav{display:flex;gap:8px;margin:16px 0}
