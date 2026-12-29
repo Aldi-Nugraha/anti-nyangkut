@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anti Nyangkut - Checklist Investor</title>
+<link rel="icon" href="https://img.icons8.com/?size=100&id=QKo7lWUjYYin&format=png&color=000000">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<div class="stiker-baris">
+<span class="stiker hijau">📈 ANTI NYANGKUT</span>
+<span class="stiker kuning">CHECKLIST 9 ✓</span>
+<span class="stiker merah">CUT -10%</span>
+</div>
+<h1>Anti Nyangkut</h1>
+<p>Skor saham 9 poin sebelum beli. Investor, bukan trader.</p>
+</header>
+<button id="tombolTema" onclick="gantiTema()">☀️ Mode Terang</button>
+<nav>
+<button class="menu aktif" onclick="tampilHalaman('dashboard', this)">Porto</button>
+<button class="menu" onclick="tampilHalaman('checklist', this)">Checklist 9</button>
+<button class="menu" onclick="tampilHalaman('kalkulator', this)">Kalkulator</button>
+</nav>
+<div class="kartu aturan">
+<b>📌 Aturan Main</b>
+<p>🟢 Skor 4,0 ke atas: jatah maks 25% porto, <b>review di -15%</b></p>
+<p>🟡 Skor 3,0 - 3,9: jatah maks 10% porto, <b>cut di -10%</b></p>
+<p>🔴 Skor di bawah 3,0: <b>jangan beli</b>, udah punya? cut di -10%</p>
+<p>⚠ 1 saham gak boleh lewat 25% porto, sebagus apapun</p>
+</div>
+<section id="dashboard" class="halaman aktif">
+<h2>Porto Gue</h2>
+<div id="ringkasanPorto"></div>
+<div class="form-grid">
+<div><label>Total Porto (Rp)</label><input type="text" inputmode="numeric" class="uang" id="totalPorto" placeholder="5.000.000"></div>
+<div><label>Kode Saham</label><input type="text" id="kodeSaham" placeholder="BRIS"></div>
+<div><label>Nilai Sekarang (Rp)</label><input type="text" inputmode="numeric" class="uang" id="nilaiSaham" placeholder="2.089.999"></div>
+<div><label>P&L (%)</label><input type="number" id="pnlSaham" step="1" placeholder="-38"></div>
+<div><label>Skor Checklist (1-5)</label><input type="text" inputmode="decimal" class="desimal" id="skorPorto" placeholder="4,4"></div>
+</div>
+<button id="tombolTambah" onclick="tambahSaham()">Tambah Saham</button>
+<button id="tombolBatal" class="hapus" onclick="batalEdit()" style="display:none">Batal Edit</button>
+<div id="daftarPorto"></div>
+</section>
+<section id="checklist" class="halaman">
+<h2>Checklist 9 Poin</h2>
+<label>Kode Saham</label>
+<input type="text" id="kodeChecklist" placeholder="COCO">
+<div id="daftarChecklist"></div>
+<button onclick="hitungSkor()">Hitung Skor</button>
+<div id="hasilSkor"></div>
+<h3>Riwayat Checklist</h3>
+<div id="riwayatChecklist"></div>
+</section>
+<section id="kalkulator" class="halaman">
+<h2>Kalkulator Lot & Cut Loss</h2>
+<label>Total Porto (Rp)</label>
+<input type="text" inputmode="numeric" class="uang" id="portoKalkulator" placeholder="5.000.000">
+<label>Harga Saham</label>
+<input type="text" inputmode="numeric" class="uang" id="hargaSaham" placeholder="468">
+<label>Skor Saham (1-5)</label>
+<input type="text" inputmode="decimal" class="desimal" id="skorSaham" placeholder="4,4">
+<button onclick="hitungKalkulator()">Hitung</button>
+<div id="hasilKalkulator"></div>
+</section>
+<footer>
+<p>Anti Nyangkut v1.9.0 &bull; Dibuat buat disiplin investor, bukan rekomendasi beli/jual</p>
+</footer>
+<div id="notif"></div>
+<script src="script.js"></script>
+</body>
+</html>
